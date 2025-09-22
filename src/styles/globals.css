@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #bfefff; /* baby blue */
   --foreground: #171717;
 }
 
@@ -20,7 +20,7 @@
 }
 
 body {
-  background: var(--background);
+  background: #bfefff !important; /* baby blue */
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
